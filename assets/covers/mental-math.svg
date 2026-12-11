@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="مدرب الحساب الذهني">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="spot" cx=".5" cy=".42" r=".55">
+      <stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ds" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="7" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#spot)"/>
+  <circle cx="284" cy="233" r="30" fill="#fff" opacity=".08"/><circle cx="647" cy="312" r="42" fill="#fff" opacity=".08"/><circle cx="615" cy="361" r="19" fill="#fff" opacity=".08"/><circle cx="259" cy="263" r="27" fill="#fff" opacity=".08"/><circle cx="245" cy="126" r="25" fill="#fff" opacity=".08"/><circle cx="302" cy="404" r="28" fill="#fff" opacity=".08"/><circle cx="258" cy="353" r="29" fill="#fff" opacity=".08"/><circle cx="600" cy="39" r="4" fill="#fff" opacity="0.40"/><circle cx="107" cy="91" r="3" fill="#fff" opacity="0.79"/><circle cx="300" cy="75" r="4" fill="#fff" opacity="0.75"/><circle cx="109" cy="56" r="4" fill="#fff" opacity="0.46"/><circle cx="54" cy="72" r="2" fill="#fff" opacity="0.78"/><circle cx="512" cy="15" r="2" fill="#fff" opacity="0.67"/><circle cx="697" cy="107" r="3" fill="#fff" opacity="0.42"/><circle cx="633" cy="34" r="5" fill="#fff" opacity="0.72"/><circle cx="394" cy="42" r="3" fill="#fff" opacity="0.48"/><circle cx="677" cy="80" r="4" fill="#fff" opacity="0.70"/><circle cx="240" cy="90" r="2" fill="#fff" opacity="0.63"/><circle cx="560" cy="75" r="3" fill="#fff" opacity="0.57"/><circle cx="227" cy="14" r="2" fill="#fff" opacity="0.76"/><circle cx="742" cy="49" r="4" fill="#fff" opacity="0.76"/><circle cx="768" cy="111" r="2" fill="#fff" opacity="0.82"/><circle cx="491" cy="89" r="2" fill="#fff" opacity="0.52"/><circle cx="676" cy="26" r="3" fill="#fff" opacity="0.65"/><circle cx="491" cy="90" r="3" fill="#fff" opacity="0.81"/><circle cx="172" cy="41" r="2" fill="#fff" opacity="0.65"/><circle cx="260" cy="64" r="3" fill="#fff" opacity="0.62"/><circle cx="779" cy="67" r="2" fill="#fff" opacity="0.56"/><circle cx="206" cy="108" r="5" fill="#fff" opacity="0.47"/><circle cx="420" cy="41" r="5" fill="#fff" opacity="0.40"/><circle cx="609" cy="62" r="4" fill="#fff" opacity="0.63"/><circle cx="330" cy="104" r="4" fill="#fff" opacity="0.74"/><circle cx="715" cy="90" r="2" fill="#fff" opacity="0.55"/>
+  <circle cx="400" cy="228" r="178" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-dasharray="4 14"/>
+  <circle cx="400" cy="228" r="138" fill="#fff" opacity=".07"/>
+  <ellipse cx="400" cy="416" rx="230" ry="34" fill="url(#floor)"/>
+  <!-- isometric podium -->
+  <polygon points="400,364 552,412 400,460 248,412" fill="#fff" opacity=".28"/>
+  <polygon points="248,412 400,460 400,488 248,440" fill="#000" opacity=".30"/>
+  <polygon points="552,412 400,460 400,488 552,440" fill="#000" opacity=".18"/>
+  <text x="632" y="148" text-anchor="middle" dominant-baseline="central" font-size="72" filter="url(#ds)">➕</text><text x="152" y="152" text-anchor="middle" dominant-baseline="central" font-size="72" filter="url(#ds)">✖️</text><text x="640" y="356" text-anchor="middle" dominant-baseline="central" font-size="68" filter="url(#ds)">🏆</text>
+  <text x="400" y="222" text-anchor="middle" dominant-baseline="central" font-size="232" filter="url(#ds)">🧮</text>
+  <path d="M463 43 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/><path d="M327 134 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/><path d="M235 121 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/><path d="M486 109 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/>
+</svg>

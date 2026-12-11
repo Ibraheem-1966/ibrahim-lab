@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="رئة المدخن مقابل الرئة السليمة">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#84cc16"/>
+    </linearGradient>
+    <radialGradient id="spot" cx=".5" cy=".42" r=".55">
+      <stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ds" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="7" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#spot)"/>
+  <circle cx="312" cy="430" r="14" fill="#fff" opacity=".08"/><circle cx="560" cy="195" r="12" fill="#fff" opacity=".08"/><circle cx="336" cy="256" r="33" fill="#fff" opacity=".08"/><circle cx="618" cy="352" r="23" fill="#fff" opacity=".08"/><circle cx="531" cy="391" r="33" fill="#fff" opacity=".08"/><circle cx="538" cy="330" r="19" fill="#fff" opacity=".08"/><circle cx="624" cy="269" r="21" fill="#fff" opacity=".08"/><circle cx="423" cy="55" r="5" fill="#fff" opacity="0.36"/><circle cx="51" cy="80" r="4" fill="#fff" opacity="0.51"/><circle cx="511" cy="46" r="3" fill="#fff" opacity="0.73"/><circle cx="101" cy="98" r="3" fill="#fff" opacity="0.77"/><circle cx="151" cy="115" r="2" fill="#fff" opacity="0.69"/><circle cx="667" cy="103" r="3" fill="#fff" opacity="0.47"/><circle cx="676" cy="100" r="2" fill="#fff" opacity="0.39"/><circle cx="55" cy="53" r="3" fill="#fff" opacity="0.59"/><circle cx="306" cy="44" r="5" fill="#fff" opacity="0.63"/><circle cx="294" cy="110" r="3" fill="#fff" opacity="0.49"/><circle cx="544" cy="39" r="4" fill="#fff" opacity="0.38"/><circle cx="285" cy="78" r="4" fill="#fff" opacity="0.59"/><circle cx="383" cy="38" r="5" fill="#fff" opacity="0.47"/><circle cx="325" cy="42" r="5" fill="#fff" opacity="0.82"/><circle cx="137" cy="108" r="5" fill="#fff" opacity="0.63"/><circle cx="620" cy="108" r="2" fill="#fff" opacity="0.55"/><circle cx="455" cy="65" r="4" fill="#fff" opacity="0.45"/><circle cx="44" cy="78" r="4" fill="#fff" opacity="0.81"/><circle cx="268" cy="120" r="3" fill="#fff" opacity="0.54"/><circle cx="304" cy="21" r="4" fill="#fff" opacity="0.40"/><circle cx="747" cy="113" r="2" fill="#fff" opacity="0.49"/><circle cx="140" cy="37" r="2" fill="#fff" opacity="0.48"/><circle cx="753" cy="69" r="5" fill="#fff" opacity="0.51"/><circle cx="536" cy="60" r="4" fill="#fff" opacity="0.74"/><circle cx="256" cy="83" r="4" fill="#fff" opacity="0.84"/><circle cx="452" cy="38" r="3" fill="#fff" opacity="0.58"/>
+  <circle cx="400" cy="228" r="178" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-dasharray="4 14"/>
+  <circle cx="400" cy="228" r="138" fill="#fff" opacity=".07"/>
+  <ellipse cx="400" cy="416" rx="230" ry="34" fill="url(#floor)"/>
+  <!-- isometric podium -->
+  <polygon points="400,364 552,412 400,460 248,412" fill="#fff" opacity=".28"/>
+  <polygon points="248,412 400,460 400,488 248,440" fill="#000" opacity=".30"/>
+  <polygon points="552,412 400,460 400,488 552,440" fill="#000" opacity=".18"/>
+  <text x="636" y="140" text-anchor="middle" dominant-baseline="central" font-size="76" filter="url(#ds)">🌿</text><text x="152" y="352" text-anchor="middle" dominant-baseline="central" font-size="76" filter="url(#ds)">🧬</text>
+  <text x="400" y="222" text-anchor="middle" dominant-baseline="central" font-size="232" filter="url(#ds)">🫁</text>
+  <path d="M189 93 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/><path d="M182 77 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/><path d="M261 132 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/><path d="M432 122 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff" opacity=".8"/>
+</svg>
